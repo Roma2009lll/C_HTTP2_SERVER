@@ -1,0 +1,6 @@
+h2server
+*.o
+*.pem
+*.key
+.vscode/
+.idea/
